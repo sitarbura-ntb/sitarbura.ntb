@@ -4,12 +4,18 @@ var map = new ol.Map({
     layers: layersList,
     view: new ol.View({
         projection: 'EPSG:4326',
-        center: [117.4, -8.6],
+        center: [117.4, -8.6], // tengah NTB
         zoom: 8,
         maxZoom: 28,
         minZoom: 5
     })
 });
+
+// paksa rotasi selalu 0 (biar tidak bisa muter)
+map.getView().on('change:rotation', function () {
+map.getView().setRotation(0);
+});
+
 
 map.once('postrender', function () {
     map.getView().fit(
@@ -20,7 +26,6 @@ map.once('postrender', function () {
         }
     );
 });
-
 
 //full zooms only
 map.getView().setProperties({constrainResolution: true});
