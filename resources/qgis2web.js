@@ -4,11 +4,21 @@ var map = new ol.Map({
     layers: layersList,
     view: new ol.View({
         projection: 'EPSG:4326',
-        center: [117.4, -8.6], // tengah NTB
+        center: [117.4, -8.6],
         zoom: 8,
         maxZoom: 28,
         minZoom: 5
     })
+});
+
+map.once('postrender', function () {
+    map.getView().fit(
+        [115.7, -9.3, 119.4, -7.8],
+        {
+            padding: [30, 30, 30, 30],
+            maxZoom: 9
+        }
+    );
 });
 
 
