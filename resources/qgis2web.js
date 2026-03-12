@@ -485,7 +485,7 @@ var coordText = lat + "°, " + lon + "°";
 popupText += `
     <hr style="margin:10px 0;">
     <div style="font-size:13px; line-height:1.6; color:#444;">
-        <strong style="color:#1e5aa5;">Koordinat Lokasi</strong><br>
+        <strong style="color:black;">Koordinat Lokasi</strong><br>
         <span id="coordText">${coordText}</span>
         <button id="copyCoordBtn" style="
             margin-left:8px;
@@ -498,7 +498,16 @@ popupText += `
         ">Copy</button>
     </div>
 `;
-
+popupText += `
+    <hr style="margin:10px 0;">
+    <div style="font-size:13px; line-height:1.6;">
+        <strong style="color:black;">Form Permohonan Informasi</strong><br>
+        <a href="https://dpu.ntbprov.go.id/forminf" target="_blank"
+           style="color:#0000EE; text-decoration:underline;">
+           https://dpu.ntbprov.go.id/forminf
+        </a>
+    </div>
+`;
 popupContent = popupText;
 popupCoord = coord;
 updatePopup();
@@ -1401,7 +1410,7 @@ window.addEventListener("load", function() {
             <li style="margin-bottom:10px;">
                 Informasi peta RTRW Provinsi NTB disediakan untuk keterbukaan informasi publik.</li>
             <li style="margin-bottom:10px;">
-                Data merujuk pada Peraturan Daerah Provinsi NTB Nomor 5 Tahun 2024 tentang RTRW Tahun 2024–2044.</li>
+                Data yang disajikan merujuk pada Peraturan Daerah Provinsi NTB Nomor 5 Tahun 2024 tentang RTRW Tahun 2024–2044.</li>
             <li style="margin-bottom:10px;">
                 Informasi tata ruang ini bukan merupakan dasar acuan dalam penerbitan Kesesuaian Kegiatan Pemanfaatan Ruang (KKPR), dalam hal telah ditetapkan rencana tata ruang di bawahnya yang lebih operasional maka penerbitan KKPR mengacu pada rencana tata ruang tersebut.</li>
             <li style="margin-bottom:10px;">
@@ -1412,6 +1421,8 @@ window.addEventListener("load", function() {
                 Pemerintah Provinsi NTB tidak bertanggung jawab atas segala kesalahan atau kerugian yang timbul karena tindakan yang berkaitan dengan penggunaan data/informasi yang disajikan pada situs ini.</li>
             <li style="margin-bottom:10px;">
                 Pemerintah Provinsi NTB tidak bertanggung jawab atas data/informasi yang disampaikan oleh pihak ketiga yang menggunakan service dari situs ini, dan berlaku sebaliknya.</li>
+            <li style="margin-bottom:10px;">
+                Untuk kebutuhan resmi yang memerlukan dokumen atau informasi tata ruang yang bersifat administratif, permohonan dapat diajukan melalui formulir permohonan informasi pada situs ini atau melalui surat resmi kepada Dinas Pekerjaan Umum, Penataan Ruang, Perumahan, dan Kawasan Permukiman Provinsi Nusa Tenggara Barat sesuai dengan ketentuan yang berlaku.</li>
             <li style="margin-bottom:10px;">
                 Dengan menggunakan situs ini, pengguna setuju dengan Syarat dan Ketentuan yang berlaku.</li>
         </ul>
